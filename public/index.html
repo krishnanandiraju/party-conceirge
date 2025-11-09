@@ -1,0 +1,476 @@
+<!doctype html>
+<html>
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>✨ Party Concierge - Your Luxury Event Planner</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=Inter:wght@300;400;500;600;700&display=swap"
+    rel="stylesheet">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Inter', system-ui, -apple-system, sans-serif;
+      background:
+        linear-gradient(135deg, rgba(102, 126, 234, 0.7) 0%, rgba(118, 75, 162, 0.8) 50%, rgba(236, 72, 153, 0.75) 100%),
+        url('https://images.unsplash.com/photo-1492684223066-81342ee5ff30?q=80&w=2070') center/cover fixed;
+      min-height: 100vh;
+      padding: 20px;
+      color: #333;
+      position: relative;
+    }
+
+    body::before {
+      content: '';
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background:
+        radial-gradient(circle at 20% 30%, rgba(255, 215, 0, 0.3) 0%, transparent 50%),
+        radial-gradient(circle at 80% 70%, rgba(236, 72, 153, 0.4) 0%, transparent 50%),
+        radial-gradient(circle at 50% 50%, rgba(124, 58, 237, 0.3) 0%, transparent 70%);
+      pointer-events: none;
+      z-index: 0;
+      animation: pulse 8s ease-in-out infinite;
+    }
+
+    @keyframes pulse {
+
+      0%,
+      100% {
+        opacity: 0.8;
+      }
+
+      50% {
+        opacity: 1;
+      }
+    }
+
+    body::after {
+      content: '';
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: url('data:image/svg+xml,<svg width="100" height="100" xmlns="http://www.w3.org/2000/svg"><defs><pattern id="confetti" x="0" y="0" width="100" height="100" patternUnits="userSpaceOnUse"><circle cx="10" cy="10" r="3" fill="rgba(255,215,0,0.6)"/><circle cx="50" cy="30" r="2.5" fill="rgba(255,100,150,0.7)"/><circle cx="80" cy="60" r="3.5" fill="rgba(100,200,255,0.6)"/><circle cx="30" cy="80" r="2" fill="rgba(150,255,150,0.5)"/><circle cx="70" cy="15" r="2" fill="rgba(255,150,50,0.6)"/><rect x="60" y="20" width="4" height="4" fill="rgba(255,255,100,0.5)" transform="rotate(45 62 22)"/><rect x="20" y="50" width="3" height="3" fill="rgba(255,100,200,0.6)" transform="rotate(30 21.5 51.5)"/><rect x="85" y="85" width="3" height="3" fill="rgba(150,150,255,0.5)" transform="rotate(60 86.5 86.5)"/></pattern></defs><rect width="100" height="100" fill="url(%23confetti)"/></svg>');
+      opacity: 0.8;
+      pointer-events: none;
+      z-index: 0;
+      animation: float 20s ease-in-out infinite;
+    }
+
+    @keyframes float {
+
+      0%,
+      100% {
+        transform: translateY(0px);
+      }
+
+      50% {
+        transform: translateY(-20px);
+      }
+    }
+
+    .container {
+      max-width: 900px;
+      margin: 0 auto;
+      position: relative;
+      z-index: 1;
+    }
+
+    .header {
+      text-align: center;
+      color: white;
+      margin-bottom: 40px;
+      animation: fadeIn 1s ease-in;
+    }
+
+    .header h1 {
+      font-family: 'Playfair Display', serif;
+      font-size: 3.5rem;
+      font-weight: 900;
+      margin-bottom: 10px;
+      text-shadow: 3px 6px 12px rgba(0, 0, 0, 0.5), 0 0 30px rgba(255, 215, 0, 0.3);
+      letter-spacing: -1px;
+    }
+
+    .header p {
+      font-size: 1.2rem;
+      font-weight: 300;
+      opacity: 0.98;
+      letter-spacing: 0.5px;
+      text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.4);
+    }
+
+    .form-card {
+      background: rgba(255, 255, 255, 0.96);
+      backdrop-filter: blur(20px) saturate(180%);
+      border-radius: 24px;
+      padding: 40px;
+      box-shadow: 0 30px 80px rgba(0, 0, 0, 0.4), 0 0 1px rgba(255, 255, 255, 0.5) inset;
+      animation: slideUp 0.8s ease-out;
+      border: 1px solid rgba(255, 255, 255, 0.5);
+    }
+
+    .form-section {
+      margin-bottom: 32px;
+    }
+
+    .form-section-title {
+      font-size: 1.1rem;
+      font-weight: 600;
+      color: #667eea;
+      margin-bottom: 16px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .form-row {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 16px;
+      margin-bottom: 16px;
+    }
+
+    .form-group {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .form-group.full {
+      grid-column: 1 / -1;
+    }
+
+    label {
+      font-size: 0.875rem;
+      font-weight: 500;
+      color: #555;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    input,
+    select {
+      padding: 14px 16px;
+      font-size: 16px;
+      border: 2px solid #e0e0e0;
+      border-radius: 12px;
+      transition: all 0.3s ease;
+      font-family: 'Inter', sans-serif;
+      background: #fafafa;
+    }
+
+    input:focus,
+    select:focus {
+      outline: none;
+      border-color: #667eea;
+      background: white;
+      box-shadow: 0 0 0 4px rgba(102, 126, 234, 0.1);
+    }
+
+    select {
+      cursor: pointer;
+      appearance: none;
+      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 12 12'%3E%3Cpath fill='%23667eea' d='M6 9L1 4h10z'/%3E%3C/svg%3E");
+      background-repeat: no-repeat;
+      background-position: right 16px center;
+      padding-right: 40px;
+    }
+
+    button {
+      width: 100%;
+      padding: 18px;
+      font-size: 1.1rem;
+      font-weight: 600;
+      background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+      color: white;
+      border: none;
+      border-radius: 12px;
+      cursor: pointer;
+      transition: all 0.3s ease;
+      box-shadow: 0 4px 15px rgba(102, 126, 234, 0.4);
+      letter-spacing: 0.5px;
+    }
+
+    button:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 6px 25px rgba(102, 126, 234, 0.5);
+    }
+
+    button:active {
+      transform: translateY(0);
+    }
+
+    .out {
+      background: rgba(255, 255, 255, 0.96);
+      backdrop-filter: blur(20px) saturate(180%);
+      border-radius: 24px;
+      padding: 40px;
+      margin-top: 30px;
+      box-shadow: 0 30px 80px rgba(0, 0, 0, 0.4), 0 0 1px rgba(255, 255, 255, 0.5) inset;
+      white-space: pre-wrap;
+      line-height: 1.8;
+      font-size: 1rem;
+      animation: fadeIn 0.5s ease-in;
+      display: none;
+      border: 1px solid rgba(255, 255, 255, 0.5);
+    }
+
+    .out.show {
+      display: block;
+    }
+
+    .out.loading {
+      text-align: center;
+      color: #667eea;
+      font-weight: 500;
+    }
+
+    .sparkle {
+      display: inline-block;
+      animation: sparkle 1.5s infinite;
+    }
+
+    @keyframes fadeIn {
+      from {
+        opacity: 0;
+      }
+
+      to {
+        opacity: 1;
+      }
+    }
+
+    @keyframes slideUp {
+      from {
+        opacity: 0;
+        transform: translateY(30px);
+      }
+
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    @keyframes sparkle {
+
+      0%,
+      100% {
+        opacity: 1;
+      }
+
+      50% {
+        opacity: 0.5;
+      }
+    }
+
+    @media (max-width: 768px) {
+      .header h1 {
+        font-size: 2.5rem;
+      }
+
+      .form-card {
+        padding: 24px;
+      }
+
+      .form-row {
+        grid-template-columns: 1fr;
+      }
+
+      .out {
+        padding: 24px;
+      }
+    }
+
+    .emoji {
+      font-style: normal;
+    }
+  </style>
+</head>
+
+<body>
+  <div class="container">
+    <div class="header">
+      <h1>✨ Party Concierge</h1>
+      <p>Your Personalized Luxury Event & Dining Experience</p>
+    </div>
+
+    <div class="form-card">
+      <form id="f">
+        <!-- Personal Info -->
+        <div class="form-section">
+          <div class="form-section-title">
+            <span class="emoji">👤</span> Personal Information
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="name">Your Name *</label>
+              <input id="name" name="name" placeholder="John Doe" required />
+            </div>
+            <div class="form-group">
+              <label for="email">Email Address *</label>
+              <input id="email" name="email" type="email" placeholder="john@example.com" required />
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="phone">Phone Number *</label>
+              <input id="phone" name="phone" type="tel" placeholder="+1 234 567 8900" required />
+            </div>
+            <div class="form-group">
+              <label for="location">City / Location *</label>
+              <input id="location" name="location" placeholder="Mumbai" required />
+            </div>
+          </div>
+        </div>
+
+        <!-- Event Details -->
+        <div class="form-section">
+          <div class="form-section-title">
+            <span class="emoji">🎉</span> Event Details
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="occasion">Occasion *</label>
+              <select id="occasion" name="occasion" required>
+                <option value="">Select an occasion...</option>
+                <option value="Birthday">🎂 Birthday Party</option>
+                <option value="Anniversary">💑 Anniversary</option>
+                <option value="Year End Party">🎊 Year End Party</option>
+                <option value="Corporate Event">💼 Corporate Event</option>
+                <option value="Wedding">💍 Wedding Celebration</option>
+                <option value="Baby Shower">👶 Baby Shower</option>
+                <option value="Engagement">💝 Engagement</option>
+                <option value="Graduation">🎓 Graduation</option>
+                <option value="Reunion">👥 Reunion</option>
+                <option value="Date Night">🌹 Romantic Date Night</option>
+                <option value="Just Because">✨ Just Because</option>
+                <option value="Other">🎈 Other Celebration</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="event_date">Event Date</label>
+              <input id="event_date" name="event_date" type="date" />
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="age_group">Age Group</label>
+              <select id="age_group" name="age_group">
+                <option value="">Select age range...</option>
+                <option value="18-24">18-24 years</option>
+                <option value="25-35">25-35 years</option>
+                <option value="36-50">36-50 years</option>
+                <option value="51+">51+ years</option>
+                <option value="Mixed">Mixed Ages</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="budget">Budget Range</label>
+              <select id="budget" name="budget">
+                <option value="">Select budget...</option>
+                <option value="₹">₹ Budget-Friendly</option>
+                <option value="₹₹">₹₹ Moderate</option>
+                <option value="₹₹₹">₹₹₹ Premium</option>
+                <option value="₹₹₹₹">₹₹₹₹ Luxury</option>
+              </select>
+            </div>
+          </div>
+        </div>
+
+        <!-- Preferences -->
+        <div class="form-section">
+          <div class="form-section-title">
+            <span class="emoji">🎨</span> Your Preferences
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="mood">Mood & Atmosphere</label>
+              <select id="mood" name="mood">
+                <option value="">Select mood...</option>
+                <option value="Romantic">💕 Romantic</option>
+                <option value="Elegant">👔 Elegant & Classy</option>
+                <option value="Vibrant">🎊 Vibrant & Energetic</option>
+                <option value="Casual">😎 Casual & Relaxed</option>
+                <option value="Sophisticated">🍷 Sophisticated</option>
+                <option value="Fun">🎉 Fun & Playful</option>
+                <option value="Intimate">🕯️ Intimate</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="theme">Cuisine / Theme</label>
+              <input id="theme" name="theme" placeholder="e.g., Italian, Rooftop, Modern Asian" />
+            </div>
+          </div>
+          <div class="form-group full">
+            <label for="preference">Special Preferences</label>
+            <input id="preference" name="preference" placeholder="e.g., Live music, Outdoor seating, Vegan options" />
+          </div>
+        </div>
+
+        <button type="submit">
+          ✨ Get My Personalized Plan
+        </button>
+      </form>
+    </div>
+
+    <div class="out" id="out"></div>
+  </div>
+
+  <script>
+    const form = document.getElementById('f');
+    const out = document.getElementById('out');
+
+    // Set minimum date to today
+    const dateInput = document.getElementById('event_date');
+    const today = new Date().toISOString().split('T')[0];
+    dateInput.setAttribute('min', today);
+
+    form.addEventListener('submit', async (e) => {
+      e.preventDefault();
+      const data = Object.fromEntries(new FormData(form).entries());
+
+      out.className = 'out show loading';
+      out.innerHTML = '<span class="sparkle">✨</span> Crafting your perfect experience...<span class="sparkle">✨</span>';
+
+      try {
+        const resp = await fetch('/api/party', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify(data)
+        });
+        const j = await resp.json();
+
+        out.className = 'out show';
+        if (j.ok) {
+          out.textContent = j.aiText;
+        } else {
+          out.innerHTML = `<span style="color: #e74c3c;">❌ Error: ${j.error}</span>`;
+        }
+      } catch (error) {
+        out.className = 'out show';
+        out.innerHTML = `<span style="color: #e74c3c;">❌ Connection error. Please try again.</span>`;
+      }
+
+      // Smooth scroll to results
+      out.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+    });
+  </script>
+</body>
+
+</html>

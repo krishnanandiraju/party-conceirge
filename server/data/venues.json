@@ -1,0 +1,438 @@
+{
+    "restaurants": [
+        {
+            "id": "r001",
+            "name": "The Grand Palazzo",
+            "type": "Restaurant",
+            "cuisine": [
+                "Italian",
+                "Contemporary",
+                "Fine Dining"
+            ],
+            "location": "Mumbai",
+            "address": "123 Marine Drive, Mumbai, Maharashtra 400020",
+            "rating": 4.8,
+            "priceRange": "₹₹₹₹",
+            "capacity": 80,
+            "description": "An exquisite fine dining destination featuring Italian and contemporary cuisine in an elegant setting with impeccable service and stunning sea views.",
+            "ambiance": [
+                "Romantic",
+                "Elegant",
+                "Sophisticated"
+            ],
+            "features": [
+                "Live Music",
+                "Outdoor Seating",
+                "Private Dining",
+                "Wine Cellar",
+                "Valet Parking"
+            ],
+            "dietaryOptions": [
+                "Vegetarian",
+                "Vegan",
+                "Gluten-Free"
+            ],
+            "openHours": "12:00 PM - 11:30 PM",
+            "phone": "+91 22 1234 5678",
+            "email": "reservations@grandpalazzo.com",
+            "website": "https://grandpalazzo.com",
+            "images": [
+                "palazzo1.jpg",
+                "palazzo2.jpg"
+            ],
+            "tieUp": true,
+            "discount": 20,
+            "discountDetails": "20% off on food bill (excluding alcohol)",
+            "bookingEnabled": true,
+            "instantConfirmation": true,
+            "avgCostPerPerson": 3500,
+            "occasions": [
+                "Anniversary",
+                "Date Night",
+                "Corporate Event",
+                "Wedding"
+            ],
+            "tags": [
+                "luxury",
+                "italian",
+                "seafood",
+                "wine",
+                "romantic"
+            ]
+        },
+        {
+            "id": "r002",
+            "name": "Spice Symphony",
+            "type": "Restaurant",
+            "cuisine": [
+                "Indian",
+                "Fusion",
+                "Modern"
+            ],
+            "location": "Mumbai",
+            "address": "456 Bandra West, Mumbai, Maharashtra 400050",
+            "rating": 4.6,
+            "priceRange": "₹₹₹",
+            "capacity": 120,
+            "description": "Modern Indian fusion restaurant offering innovative dishes that blend traditional flavors with contemporary techniques. Perfect for those seeking authentic yet creative Indian cuisine.",
+            "ambiance": [
+                "Vibrant",
+                "Casual",
+                "Fun"
+            ],
+            "features": [
+                "Rooftop Seating",
+                "Bar",
+                "DJ Nights",
+                "Group Bookings"
+            ],
+            "dietaryOptions": [
+                "Vegetarian",
+                "Vegan",
+                "Jain"
+            ],
+            "openHours": "11:00 AM - 12:00 AM",
+            "phone": "+91 22 2345 6789",
+            "email": "hello@spicesymphony.com",
+            "website": "https://spicesymphony.com",
+            "images": [
+                "spice1.jpg",
+                "spice2.jpg"
+            ],
+            "tieUp": true,
+            "discount": 15,
+            "discountDetails": "15% off on total bill + complimentary dessert",
+            "bookingEnabled": true,
+            "instantConfirmation": true,
+            "avgCostPerPerson": 2000,
+            "occasions": [
+                "Birthday",
+                "Year End Party",
+                "Reunion",
+                "Casual"
+            ],
+            "tags": [
+                "indian",
+                "fusion",
+                "rooftop",
+                "party",
+                "spicy"
+            ]
+        },
+        {
+            "id": "r003",
+            "name": "Ocean Breeze Bistro",
+            "type": "Restaurant",
+            "cuisine": [
+                "Seafood",
+                "Mediterranean",
+                "Continental"
+            ],
+            "location": "Mumbai",
+            "address": "789 Juhu Beach, Mumbai, Maharashtra 400049",
+            "rating": 4.5,
+            "priceRange": "₹₹",
+            "capacity": 60,
+            "description": "Beachside bistro specializing in fresh seafood and Mediterranean flavors. Casual atmosphere with stunning ocean views makes it perfect for relaxed gatherings.",
+            "ambiance": [
+                "Casual",
+                "Intimate",
+                "Relaxed"
+            ],
+            "features": [
+                "Beach View",
+                "Outdoor Seating",
+                "Live Acoustic Music",
+                "Pet Friendly"
+            ],
+            "dietaryOptions": [
+                "Vegetarian",
+                "Pescatarian"
+            ],
+            "openHours": "12:00 PM - 11:00 PM",
+            "phone": "+91 22 3456 7890",
+            "email": "bookings@oceanbistro.com",
+            "website": "https://oceanbreezebistro.com",
+            "images": [
+                "ocean1.jpg",
+                "ocean2.jpg"
+            ],
+            "tieUp": true,
+            "discount": 10,
+            "discountDetails": "10% off + free welcome drinks",
+            "bookingEnabled": true,
+            "instantConfirmation": false,
+            "avgCostPerPerson": 1500,
+            "occasions": [
+                "Date Night",
+                "Casual",
+                "Just Because"
+            ],
+            "tags": [
+                "seafood",
+                "beach",
+                "casual",
+                "sunset",
+                "mediterranean"
+            ]
+        },
+        {
+            "id": "r004",
+            "name": "Royale Banquet Hall",
+            "type": "Banquet",
+            "cuisine": [
+                "Multi-Cuisine",
+                "Customizable"
+            ],
+            "location": "Mumbai",
+            "address": "321 Andheri East, Mumbai, Maharashtra 400069",
+            "rating": 4.7,
+            "priceRange": "₹₹₹",
+            "capacity": 300,
+            "description": "Luxurious banquet hall perfect for large celebrations. Full-service venue with in-house catering, decoration, and entertainment arrangements.",
+            "ambiance": [
+                "Elegant",
+                "Grand",
+                "Sophisticated"
+            ],
+            "features": [
+                "Full Service",
+                "Audio/Visual Equipment",
+                "Stage",
+                "Dance Floor",
+                "Valet Parking",
+                "Decor Services"
+            ],
+            "dietaryOptions": [
+                "All Options Available"
+            ],
+            "openHours": "Event Basis",
+            "phone": "+91 22 4567 8901",
+            "email": "events@royalebanquet.com",
+            "website": "https://royalebanquet.com",
+            "images": [
+                "royale1.jpg",
+                "royale2.jpg"
+            ],
+            "tieUp": true,
+            "discount": 25,
+            "discountDetails": "25% off on venue + 10% off on catering packages",
+            "bookingEnabled": true,
+            "instantConfirmation": false,
+            "avgCostPerPerson": 2500,
+            "occasions": [
+                "Wedding",
+                "Corporate Event",
+                "Year End Party",
+                "Birthday",
+                "Engagement"
+            ],
+            "tags": [
+                "banquet",
+                "wedding",
+                "party",
+                "corporate",
+                "large-venue"
+            ]
+        },
+        {
+            "id": "r005",
+            "name": "Zen Garden Restaurant",
+            "type": "Restaurant",
+            "cuisine": [
+                "Asian",
+                "Japanese",
+                "Thai"
+            ],
+            "location": "Mumbai",
+            "address": "567 Lower Parel, Mumbai, Maharashtra 400013",
+            "rating": 4.4,
+            "priceRange": "₹₹₹",
+            "capacity": 50,
+            "description": "Tranquil Asian dining experience with authentic Japanese and Thai cuisine. Minimalist design with zen garden views creates a peaceful atmosphere.",
+            "ambiance": [
+                "Intimate",
+                "Sophisticated",
+                "Calm"
+            ],
+            "features": [
+                "Private Rooms",
+                "Sake Bar",
+                "Sushi Bar",
+                "Garden View"
+            ],
+            "dietaryOptions": [
+                "Vegetarian",
+                "Vegan",
+                "Gluten-Free"
+            ],
+            "openHours": "12:30 PM - 11:00 PM",
+            "phone": "+91 22 5678 9012",
+            "email": "reserve@zengarden.com",
+            "website": "https://zengardenrestaurant.com",
+            "images": [
+                "zen1.jpg",
+                "zen2.jpg"
+            ],
+            "tieUp": true,
+            "discount": 12,
+            "discountDetails": "12% off + complimentary sake tasting",
+            "bookingEnabled": true,
+            "instantConfirmation": true,
+            "avgCostPerPerson": 2200,
+            "occasions": [
+                "Date Night",
+                "Anniversary",
+                "Corporate Event"
+            ],
+            "tags": [
+                "japanese",
+                "sushi",
+                "zen",
+                "quiet",
+                "asian"
+            ]
+        }
+    ],
+    "events": [
+        {
+            "id": "e001",
+            "name": "Jazz & Wine Nights",
+            "type": "Event",
+            "venue": "Symphony Hall",
+            "location": "Mumbai",
+            "address": "Downtown Arts District, Mumbai",
+            "recurring": true,
+            "frequency": "Every Friday & Saturday",
+            "nextDate": "2025-11-15",
+            "rating": 4.7,
+            "priceRange": "₹₹₹",
+            "capacity": 200,
+            "description": "An elegant evening of live jazz featuring world-class musicians paired with premium wines. Perfect for sophisticated entertainment.",
+            "ambiance": [
+                "Sophisticated",
+                "Elegant",
+                "Romantic"
+            ],
+            "duration": "3 hours",
+            "includesFood": true,
+            "includesDrinks": false,
+            "phone": "+91 22 6789 0123",
+            "email": "tickets@symphonyhall.com",
+            "website": "https://symphonyhall.com/jazz-nights",
+            "images": [
+                "jazz1.jpg",
+                "jazz2.jpg"
+            ],
+            "tieUp": true,
+            "discount": 15,
+            "discountDetails": "15% off on couple tickets",
+            "bookingEnabled": true,
+            "instantConfirmation": true,
+            "ticketPrice": 1500,
+            "occasions": [
+                "Date Night",
+                "Anniversary"
+            ],
+            "tags": [
+                "jazz",
+                "music",
+                "wine",
+                "live-music",
+                "entertainment"
+            ]
+        },
+        {
+            "id": "e002",
+            "name": "Rooftop Sundowner Party",
+            "type": "Event",
+            "venue": "Sky Lounge Mumbai",
+            "location": "Mumbai",
+            "address": "45th Floor, BKC, Mumbai",
+            "recurring": true,
+            "frequency": "Every Sunday",
+            "nextDate": "2025-11-10",
+            "rating": 4.8,
+            "priceRange": "₹₹₹₹",
+            "capacity": 150,
+            "description": "Premium rooftop party with live DJ, unlimited drinks, and stunning sunset views of the Mumbai skyline.",
+            "ambiance": [
+                "Vibrant",
+                "Fun",
+                "Energetic"
+            ],
+            "duration": "4 hours",
+            "includesFood": true,
+            "includesDrinks": true,
+            "phone": "+91 22 7890 1234",
+            "email": "events@skylounge.com",
+            "website": "https://skylounge.com/sundowner",
+            "images": [
+                "rooftop1.jpg",
+                "rooftop2.jpg"
+            ],
+            "tieUp": true,
+            "discount": 20,
+            "discountDetails": "20% off + priority entry",
+            "bookingEnabled": true,
+            "instantConfirmation": true,
+            "ticketPrice": 3000,
+            "occasions": [
+                "Year End Party",
+                "Birthday",
+                "Just Because"
+            ],
+            "tags": [
+                "rooftop",
+                "party",
+                "dj",
+                "drinks",
+                "sunset"
+            ]
+        },
+        {
+            "id": "e003",
+            "name": "Corporate Networking Mixer",
+            "type": "Event",
+            "venue": "Business Hub Conference Center",
+            "location": "Mumbai",
+            "address": "Nariman Point, Mumbai",
+            "recurring": true,
+            "frequency": "Monthly - First Thursday",
+            "nextDate": "2025-12-05",
+            "rating": 4.5,
+            "priceRange": "₹₹",
+            "capacity": 100,
+            "description": "Professional networking event for business leaders and entrepreneurs. Includes panel discussions and cocktail hour.",
+            "ambiance": [
+                "Professional",
+                "Elegant"
+            ],
+            "duration": "3 hours",
+            "includesFood": true,
+            "includesDrinks": true,
+            "phone": "+91 22 8901 2345",
+            "email": "register@businesshub.com",
+            "website": "https://businesshub.com/networking",
+            "images": [
+                "corporate1.jpg",
+                "corporate2.jpg"
+            ],
+            "tieUp": true,
+            "discount": 30,
+            "discountDetails": "30% off for group bookings (5+)",
+            "bookingEnabled": true,
+            "instantConfirmation": false,
+            "ticketPrice": 800,
+            "occasions": [
+                "Corporate Event"
+            ],
+            "tags": [
+                "networking",
+                "business",
+                "corporate",
+                "professional"
+            ]
+        }
+    ]
+}
